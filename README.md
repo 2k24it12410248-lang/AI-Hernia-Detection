@@ -1,6 +1,5 @@
 # AI-Hernia-Detection
 AI-Based Hernia Detection Using Chest X-Ray Images and Deep Learning.
-# AI-Based Hernia Detection Using Chest X-Ray Images
 
 ## Project Overview
 This project aims to develop an AI-based system for detecting Hernia from chest X-ray images using Deep Learning.
