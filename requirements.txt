@@ -1,0 +1,7 @@
+streamlit>=1.36,<2.0
+Pillow>=10.0
+numpy>=1.26
+# Install PyTorch and torchvision using the official selector for your system:
+# https://pytorch.org/get-started/locally/
+torch
+torchvision
